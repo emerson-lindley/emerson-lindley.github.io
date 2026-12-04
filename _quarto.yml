@@ -1,7 +1,25 @@
 project:
   type: website
   output-dir: docs
-  title: "emerson-lindley.github.io"
+  title: "Emerson Lindley"
+  
+website:
+  title: "Emerson Lindley"
+  navbar:
+    left:
+      - href: emerson-lindley.github.io.qmd
+        text: Home
+      - professional-experience.qmd
+      - research-experience.qmd
+      - sustainability-projects.qmd
+      - leadership-experience.qmd
+
+format:
+  html:
+    theme: minty
+    css: styles.css
+    toc: true
 
 editor: visual
+
 

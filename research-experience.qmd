@@ -1,0 +1,58 @@
+---
+title: "Research"
+format: html
+---
+
+------------------------------------------------------------------------
+
+### 🗑️ Waste-to-Value Economies (WAVE)
+
+My current research project is focused on quantifying and mapping waste streams in the Colorado Front Range to identify opportunities for cross-sector collaboration in what we call Waste-to-Value Economies (WAVE). This involves building stakeholder relationships, collecting both qualitative and quantitative data from these stakeholders, and compiling a geospatial database from this information. The end goal is to build a community of stakeholders and to build networks that enable development of novel waste valorization pathways and technologies.
+
+**My Responsibilities**
+
+- Create and manage the project schedule to ensure deliverables are completed by the deadlines set forth in the project proposal.
+
+- Synthesize literature on the current state of both circularity across sectors and valorization methods for waste feedstocks.
+
+- Collect data from publicly accessible sources, including government websites, waste audit reports, and third-party reporters.
+
+- Standardize data to a format that can be easily visualized using geospatial mapping techniques.
+
+- Facilitate connections with potential stakeholders by conducting initial outreach on the project and its benefits for local businesses.
+
+**Deliverables**
+
+This project is still in its early stages, but it is hoped to produce the following deliverables:
+
+- A comprehensive literature review detailing sector readiness for circularity and current methods of waste valorization by feedstock.
+
+- A geospatial database of waste feedstocks in the Colorado Front Range.
+
+- A pilot project to implement one or two of the most promising valorization pathways.
+
+------------------------------------------------------------------------
+
+### 🌳 Urban & Reclaimed Wood Utilization
+
+My undergraduate research focused on policies and initiatives to increase the use of urban and reclaimed wood in the United States. These wood sources are typically treated as waste streams, but they offer a viable pathway to circularity through the creation of value-added products from these materials. Recognizing this value, some cities, counties, and states have implemented policies and other initiatives to encourage these higher value uses. This project aimed to conduct a census of these policies and initiatives, interview key stakeholders for in-depth information on their efforts, and analyze relevant case studies to identify strengths, weaknesses, and lessons learned.
+
+**My Responsibilities**
+
+- Conducted a comprehensive literature review of urban and reclaimed wood utilization initiatives across the country.
+
+- Compiled a census of current policies and initiatives, including key details such as start date, focus area, and strategies used in each initiative.
+
+- Interviewed industry stakeholders – including government officials, initiative directors, and community partners – to understand motivations, challenges, benefits, and other initiative attributes.
+
+- Analyzed four initiative case studies to assess strengths, weaknesses, and key lessons from each to be applied in emerging projects.
+
+- Presented and published the findings in multiple end reports tailored toward a variety of stakeholders, including academic stakeholders and industry partners.
+
+**Deliverables**
+
+- A comprehensive final report on the research conducted, primary and secondary findings, and overarching conclusions.
+
+- A *summa cum laude* [undergraduate honors thesis](attachments/lindley-honors-thesis.pdf), including both a written dissertation and an oral defense.
+
+- A [peer-reviewed academic paper](attachments/espinoza-et-al-2026.pdf) published in *BioResources*.

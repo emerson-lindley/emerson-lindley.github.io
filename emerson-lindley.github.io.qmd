@@ -1,11 +1,31 @@
 ---
-title: "emerson-lindley.github.io"
+title: "Emerson Lindley"
+format: html
+image: Emerson Lindley.jpg
+
+about: 
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - text: LinkedIn
+      href: www.linkedin.com/in/emerson-lindley
+    - text: GitHub
+      href: https://github.com/emerson-lindley
+    - text: Email
+      href: mailto:emerson.lindley@colostate.edu 
+      
+toc: false
 ---
 
-## Quarto
+### About Me
 
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
+My name is Emerson Lindley, and I am a sustainability professional focused on sustainable carbon management and climate solutions. I am skilled in conducting sustainability research, developing realistic solutions, and following through on their implementation. I seek to utilize these skills to develop resiliency in organizations for the betterment of society and the planet.
 
-```{r}
-1 + 1
-```
+------------------------------------------------------------------------
+
+### Education
+
+**Professional Science Master's** in Ecosystem Science & Sustainability \| *Colorado State University*, August 2026 - December 2027
+
+**Bachelor of Science** in Sustainable Systems Management \| *University of Minnesota*, September 2023 - May 2026
